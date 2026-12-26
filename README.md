@@ -78,16 +78,25 @@ Then: The system cancels the appointment.
 ##Definition of Ready
 
 Description is clear.
+
 acceptance criteria are ready.
+
 Story is estimated.
+
 Dependencies are identified.
+
 Story is prioritized.
 
 ##Definition of Done 
 
 Coding is completed.
+
 Code is reviewed.
+
 Unit testing is completed.
+
 Quality testing is passed.
+
 Documentation is updated.
+
 Feature is deployed to staging.
